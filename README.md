@@ -7,8 +7,8 @@
 </p>
 
 <p align="center">
-  <a href="https://binshefat.github.io"><img alt="Website: binshefat.github.io" src="https://img.shields.io/badge/Website-binshefat.github.io-0A5F63?style=flat-square"></a>
-  <a href="https://github.com/binshefat/binshefat/blob/main/CV.md"><img alt="View my CV" src="https://img.shields.io/badge/CV-View-2EA44F?style=flat-square"></a>
+  <a href="https://faysal-mondal.github.io"><img alt="Website: faysal-mondal.github.io" src="https://img.shields.io/badge/Website-faysal--mondal.github.io-0A5F63?style=flat-square"></a>
+  <a href="https://github.com/faysal-mondal/faysal-mondal/blob/main/CV.md"><img alt="View my CV" src="https://img.shields.io/badge/CV-View-2EA44F?style=flat-square"></a>
   <a href="https://www.linkedin.com/in/faysal-mondal"><img alt="LinkedIn: faysal-mondal" src="https://img.shields.io/badge/LinkedIn-faysal--mondal-0A66C2?style=flat-square"></a>
   <a href="https://t.me/faysal041"><img alt="Telegram: @faysal041" src="https://img.shields.io/badge/Telegram-@faysal041-26A5E4?style=flat-square&logo=telegram&logoColor=white"></a>
 </p>
@@ -100,7 +100,7 @@ I build SaaS products, web apps, mobile apps and Telegram bots, and I know how t
 - Rewrites text in academic, casual, business and creative styles
 - Gives essay feedback on grammar and structure
 
-**[Mediary](https://github.com/binshefat/medtracker)**, an offline medicine tracker built with Flutter
+**[Mediary](https://github.com/faysal-mondal/medtracker)**, an offline medicine tracker built with Flutter
 
 - Medicine schedules with daily reminders and low-stock warnings
 - Prescriptions and medical reports stored with photo or PDF attachments

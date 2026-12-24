@@ -4,7 +4,7 @@
 
 Bangladesh (UTC+6) · Open to remote roles and freelance projects
 
-[Website](https://binshefat.github.io) · [PDF version](https://binshefat.github.io/Md-Faysal-Mondal-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/faysal-mondal) · [GitHub](https://github.com/binshefat) · [Telegram](https://t.me/faysal041)
+[Website](https://faysal-mondal.github.io) · [PDF version](https://faysal-mondal.github.io/Md-Faysal-Mondal-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/faysal-mondal) · [GitHub](https://github.com/faysal-mondal) · [Telegram](https://t.me/faysal041)
 
 ---
 
@@ -79,7 +79,7 @@ Developer with about 4 years of experience building SaaS products, web apps, Tel
 - Rewrites text in academic, casual, business and creative styles
 - Gives essay feedback on grammar and structure
 
-### [Mediary](https://github.com/binshefat/medtracker)
+### [Mediary](https://github.com/faysal-mondal/medtracker)
 
 *Offline medicine tracker · Flutter, Dart, Hive, Provider*
 
