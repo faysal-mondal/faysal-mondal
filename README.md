@@ -15,7 +15,7 @@ I build web and mobile products, and I know how to bring users to them. I have a
 
 | Web and SaaS | Mobile apps | Growth and tracking |
 | :--- | :--- | :--- |
-| Web apps, SaaS products, REST APIs and API integrations, deployed on Ubuntu VPS with Nginx | Flutter apps with local storage, notifications and multi-language support | Google Ads and Meta Ads campaigns, SEO, GA4, Tag Manager and conversion tracking |
+| Web apps, SaaS products, REST APIs and API integrations, deployed on Ubuntu VPS with Nginx | Flutter apps for Android, iOS and iPad, with local storage, notifications and multi-language support | Google Ads and Meta Ads campaigns, SEO, GA4, Tag Manager and conversion tracking |
 
 ### Tech stack
 
@@ -35,6 +35,8 @@ I build web and mobile products, and I know how to bring users to them. I have a
       <img alt="Flutter" src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white">
       <img alt="Dart" src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white">
       <img alt="Android" src="https://img.shields.io/badge/Android-34A853?style=flat-square&logo=android&logoColor=white">
+      <img alt="iOS" src="https://img.shields.io/badge/iOS-000000?style=flat-square&logo=apple&logoColor=white">
+      <img alt="iPadOS" src="https://img.shields.io/badge/iPadOS-333333?style=flat-square&logo=apple&logoColor=white">
     </td>
   </tr>
   <tr>
