@@ -54,6 +54,14 @@ Developer with about 4 years of experience building SaaS products, web apps, Tel
 - Splits each file into up to 32 parallel connections, with idle connections helping the slowest part
 - Resumes downloads after a crash or restart
 
+### [humanfy AI](https://play.google.com/store/apps/details?id=com.humanfy.humanfy_ai)
+
+*AI writing app for Android · Published on Google Play*
+
+- Scores how likely a text is to be AI-generated, from pasted text or a PDF
+- Rewrites text in academic, casual, business and creative styles
+- Gives essay feedback on grammar and structure
+
 ### [Mediary](https://github.com/binshefat/medtracker)
 
 *Offline medicine tracker · Flutter, Dart, Hive, Provider*
