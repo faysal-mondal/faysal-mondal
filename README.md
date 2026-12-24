@@ -9,13 +9,13 @@
 
 ### About me
 
-I build web and mobile products, and I know how to bring users to them. I have about 4 years of experience in development and digital marketing, across my own businesses and client work.
+I build SaaS products, web apps, mobile apps and Telegram bots, and I know how to bring users to them. I have about 4 years of experience in development and digital marketing, across my own businesses and client work.
 
 ### What I do
 
 | Web and SaaS | Mobile apps | Growth and tracking |
 | :--- | :--- | :--- |
-| Web apps, SaaS products, REST APIs and API integrations, deployed on Ubuntu VPS with Nginx | Flutter apps for Android, iOS and iPad, with local storage, notifications and multi-language support | Google Ads and Meta Ads campaigns, SEO, GA4, Tag Manager and conversion tracking |
+| SaaS products, web apps, Telegram bots, REST APIs and API integrations, deployed on Ubuntu VPS with Nginx | Flutter apps for Android, iOS and iPad, with local storage, notifications and multi-language support | Google Ads and Meta Ads campaigns, SEO, GA4, Tag Manager and conversion tracking |
 
 ### Tech stack
 
@@ -44,6 +44,7 @@ I build web and mobile products, and I know how to bring users to them. I have a
     <td>
       <img alt="Node.js" src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white">
       <img alt="MySQL" src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white">
+      <img alt="Telegram Bots" src="https://img.shields.io/badge/Telegram%20Bots-26A5E4?style=flat-square&logo=telegram&logoColor=white">
     </td>
   </tr>
   <tr>
