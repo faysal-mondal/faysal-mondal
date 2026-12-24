@@ -7,6 +7,7 @@
 </p>
 
 <p align="center">
+  <a href="https://www.linkedin.com/in/faysal-mondal"><img alt="LinkedIn: faysal-mondal" src="https://img.shields.io/badge/LinkedIn-faysal--mondal-0A66C2?style=flat-square"></a>
   <a href="https://t.me/faysal041"><img alt="Telegram: @faysal041" src="https://img.shields.io/badge/Telegram-@faysal041-26A5E4?style=flat-square&logo=telegram&logoColor=white"></a>
 </p>
 
