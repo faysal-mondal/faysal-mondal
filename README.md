@@ -89,4 +89,6 @@ I build SaaS products, web apps, mobile apps and Telegram bots, and I know how t
 
 ### Education
 
-**B.Tech in Computer Science & Engineering**, I.K. Gujral Punjab Technical University (2021–2025)
+- **B.Tech in Computer Science & Engineering**, I.K. Gujral Punjab Technical University (2021–2025)
+- **Higher Secondary Certificate (HSC)**, Govt. Shah Abdur Rouf College (2020)
+- **Secondary School Certificate (SSC)**, Pirganj Govt. High School (2018)
