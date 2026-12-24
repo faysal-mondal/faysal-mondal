@@ -4,7 +4,7 @@
 
 Bangladesh (UTC+6) · Open to remote roles and freelance projects
 
-[Website](https://faysal-mondal.github.io) · [PDF version](https://faysal-mondal.github.io/Md-Faysal-Mondal-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/faysal-mondal) · [GitHub](https://github.com/faysal-mondal) · [Telegram](https://t.me/faysal041)
+[faysal.flutter@gmail.com](mailto:faysal.flutter@gmail.com) · [Website](https://faysal-mondal.github.io) · [PDF version](https://faysal-mondal.github.io/Md-Faysal-Mondal-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/faysal-mondal) · [GitHub](https://github.com/faysal-mondal) · [Telegram](https://t.me/faysal041)
 
 ---
 
