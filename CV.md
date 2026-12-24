@@ -44,6 +44,14 @@ Developer with about 4 years of experience building SaaS products, web apps, Tel
 - Integrate REST APIs, Firebase authentication, databases and push notifications
 - Handle releases, updates and ongoing maintenance
 
+### Performance Marketing, Self-employed
+
+*Own businesses and client work · Remote*
+
+- Run Google Ads and Meta Ads campaigns for my own businesses and for clients
+- Set up GA4, Google Tag Manager, Meta Pixel and conversion tracking
+- Handle SEO, campaign management and client communication
+
 ## Projects
 
 ### [DownKite](https://downkite.com)
