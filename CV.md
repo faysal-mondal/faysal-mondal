@@ -95,4 +95,4 @@ Developer with about 4 years of experience building SaaS products, web apps, Tel
 
 ## Languages
 
-Bangla (native), English (professional working proficiency), Hindi
+Bangla (native), English (professional working proficiency), Hindi (limited)
