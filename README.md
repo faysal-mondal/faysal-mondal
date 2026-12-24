@@ -42,6 +42,7 @@ I build SaaS products, web apps, mobile apps and Telegram bots, and I know how t
     <td>
       <img alt="Flutter" src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white">
       <img alt="Dart" src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white">
+      <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white">
       <img alt="Android" src="https://img.shields.io/badge/Android-34A853?style=flat-square&logo=android&logoColor=white">
       <img alt="iOS" src="https://img.shields.io/badge/iOS-000000?style=flat-square&logo=apple&logoColor=white">
       <img alt="iPadOS" src="https://img.shields.io/badge/iPadOS-333333?style=flat-square&logo=apple&logoColor=white">
@@ -53,6 +54,8 @@ I build SaaS products, web apps, mobile apps and Telegram bots, and I know how t
       <img alt="Node.js" src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white">
       <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
       <img alt="MySQL" src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white">
+      <img alt="Firebase" src="https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white">
+      <img alt="Stripe" src="https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white">
     </td>
   </tr>
   <tr>
@@ -82,8 +85,9 @@ I build SaaS products, web apps, mobile apps and Telegram bots, and I know how t
 
 **[DownKite](https://downkite.com)**, a download manager I built for Windows and macOS
 
-- Desktop app for Windows and macOS
-- Companion browser extension
+- Splits each file into up to 32 connections, with finished ones helping the slowest
+- Resumes downloads after a crash or restart
+- Comes with a Chrome extension and its own website, all built by me
 
 **SmartPOS**, a multi-tenant POS system (SaaS) I built for supershops, pharmacies and restaurants
 
