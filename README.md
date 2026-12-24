@@ -84,6 +84,12 @@ I build SaaS products, web apps, mobile apps and Telegram bots, and I know how t
 - Desktop app for Windows and macOS
 - Companion browser extension
 
+**[humanfy AI](https://play.google.com/store/apps/details?id=com.humanfy.humanfy_ai)**, an AI writing app I built and published on Google Play
+
+- Scores how likely a text is to be AI-generated, from pasted text or a PDF
+- Rewrites text in academic, casual, business and creative styles
+- Gives essay feedback on grammar and structure
+
 **[Mediary](https://github.com/binshefat/medtracker)**, an offline medicine tracker built with Flutter
 
 - Medicine schedules with daily reminders and low-stock warnings
