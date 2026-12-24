@@ -6,6 +6,10 @@
   Bangladesh (UTC+6) &nbsp;·&nbsp; Open to remote jobs and freelance projects
 </p>
 
+<p align="center">
+  <a href="https://t.me/faysal041"><img alt="Telegram: @faysal041" src="https://img.shields.io/badge/Telegram-@faysal041-26A5E4?style=flat-square&logo=telegram&logoColor=white"></a>
+</p>
+
 ---
 
 ### About me
