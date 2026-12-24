@@ -4,7 +4,7 @@
 
 Bangladesh (UTC+6) · Open to remote roles and freelance projects
 
-[LinkedIn](https://www.linkedin.com/in/faysal-mondal) · [GitHub](https://github.com/binshefat) · [Telegram](https://t.me/faysal041)
+[Website](https://binshefat.github.io) · [PDF version](https://binshefat.github.io/Md-Faysal-Mondal-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/faysal-mondal) · [GitHub](https://github.com/binshefat) · [Telegram](https://t.me/faysal041)
 
 ---
 
