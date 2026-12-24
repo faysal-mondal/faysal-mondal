@@ -1,16 +1,28 @@
-## Hi there 👋
+## Hi, I'm Md Faysal Mondal
 
-<!--
-**binshefat/binshefat** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack and Flutter developer from Bangladesh with about 4 years of experience in development and digital marketing, across my own businesses and client work.
 
-Here are some ideas to get you started:
+### What I do
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Build web apps, SaaS products and REST APIs
+- Build mobile apps with Flutter
+- Set up and manage ad campaigns, SEO and conversion tracking
+
+### Skills
+
+- **Frontend:** HTML, CSS, JavaScript, React
+- **Mobile:** Flutter, Dart, Android
+- **Backend:** Node.js, MySQL, REST APIs
+- **Server:** Ubuntu, VPS, Nginx
+- **Marketing:** Google Ads, Meta Ads, SEO
+- **Analytics:** GA4, Google Tag Manager, Meta Pixel
+
+### Featured project
+
+- [Mediary](https://github.com/binshefat/medtracker): a medicine tracker app with reminders, prescriptions, reports and dose history, built with Flutter
+
+### Education
+
+B.Tech in Computer Science & Engineering, I.K. Gujral Punjab Technical University (2021–2025)
+
+Open to remote jobs and freelance projects.
