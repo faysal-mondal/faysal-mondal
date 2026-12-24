@@ -71,7 +71,12 @@ I build SaaS products, web apps, mobile apps and Telegram bots, and I know how t
   </tr>
 </table>
 
-### Featured project
+### Featured projects
+
+**DownKite**, a download manager I built for Windows and macOS
+
+- Desktop app for Windows and macOS
+- Companion browser extension
 
 **[Mediary](https://github.com/binshefat/medtracker)**, an offline medicine tracker built with Flutter
 
