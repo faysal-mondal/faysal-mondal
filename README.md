@@ -73,7 +73,7 @@ I build SaaS products, web apps, mobile apps and Telegram bots, and I know how t
 
 ### Featured projects
 
-**DownKite**, a download manager I built for Windows and macOS
+**[DownKite](https://downkite.com)**, a download manager I built for Windows and macOS
 
 - Desktop app for Windows and macOS
 - Companion browser extension
