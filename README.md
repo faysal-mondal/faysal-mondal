@@ -1,7 +1,8 @@
 <h1 align="center">Md Faysal Mondal</h1>
 
 <p align="center">
-  <b>Full-Stack &amp; Flutter Developer &nbsp;|&nbsp; Digital Marketing</b><br>
+  <b>Full-Stack &amp; Mobile App Developer &nbsp;|&nbsp; Performance Marketing Specialist</b><br>
+  SaaS &nbsp;·&nbsp; Web &nbsp;·&nbsp; Android &amp; iOS &nbsp;·&nbsp; Telegram Bots &nbsp;·&nbsp; Google &amp; Meta Ads<br>
   Bangladesh (UTC+6) &nbsp;·&nbsp; Open to remote jobs and freelance projects
 </p>
 
@@ -43,6 +44,7 @@ I build SaaS products, web apps, mobile apps and Telegram bots, and I know how t
     <td><b>Backend</b></td>
     <td>
       <img alt="Node.js" src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white">
+      <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
       <img alt="MySQL" src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white">
       <img alt="Telegram Bots" src="https://img.shields.io/badge/Telegram%20Bots-26A5E4?style=flat-square&logo=telegram&logoColor=white">
     </td>
