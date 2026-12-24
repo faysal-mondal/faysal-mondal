@@ -84,6 +84,15 @@ I build SaaS products, web apps, mobile apps and Telegram bots, and I know how t
 - Desktop app for Windows and macOS
 - Companion browser extension
 
+**SmartPOS**, a multi-tenant POS system (SaaS) I built for supershops, pharmacies and restaurants
+
+- Barcode sales, split payments, customer credit, returns and cash register shifts
+- Batch and expiry tracking, with the earliest-expiring stock sold first
+- Table orders, a kitchen display and recipe-based stock for restaurants
+- Six staff roles, multiple branches and an audit log
+
+`Node.js` `Express` `React` `PostgreSQL` `Tailwind CSS` `Docker`
+
 **[humanfy AI](https://play.google.com/store/apps/details?id=com.humanfy.humanfy_ai)**, an AI writing app I built and published on Google Play
 
 - Scores how likely a text is to be AI-generated, from pasted text or a PDF
