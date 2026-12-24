@@ -1,28 +1,83 @@
-## Hi, I'm Md Faysal Mondal
+<h1 align="center">Md Faysal Mondal</h1>
 
-Full-stack and Flutter developer from Bangladesh with about 4 years of experience in development and digital marketing, across my own businesses and client work.
+<p align="center">
+  <b>Full-Stack &amp; Flutter Developer &nbsp;|&nbsp; Digital Marketing</b><br>
+  Bangladesh (UTC+6) &nbsp;·&nbsp; Open to remote jobs and freelance projects
+</p>
+
+---
+
+### About me
+
+I build web and mobile products, and I know how to bring users to them. I have about 4 years of experience in development and digital marketing, across my own businesses and client work.
 
 ### What I do
 
-- Build web apps, SaaS products and REST APIs
-- Build mobile apps with Flutter
-- Set up and manage ad campaigns, SEO and conversion tracking
+| Web and SaaS | Mobile apps | Growth and tracking |
+| :--- | :--- | :--- |
+| Web apps, SaaS products, REST APIs and API integrations, deployed on Ubuntu VPS with Nginx | Flutter apps with local storage, notifications and multi-language support | Google Ads and Meta Ads campaigns, SEO, GA4, Tag Manager and conversion tracking |
 
-### Skills
+### Tech stack
 
-- **Frontend:** HTML, CSS, JavaScript, React
-- **Mobile:** Flutter, Dart, Android
-- **Backend:** Node.js, MySQL, REST APIs
-- **Server:** Ubuntu, VPS, Nginx
-- **Marketing:** Google Ads, Meta Ads, SEO
-- **Analytics:** GA4, Google Tag Manager, Meta Pixel
+<table>
+  <tr>
+    <td><b>Frontend</b></td>
+    <td>
+      <img alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white">
+      <img alt="CSS" src="https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css&logoColor=white">
+      <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black">
+      <img alt="React" src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB">
+    </td>
+  </tr>
+  <tr>
+    <td><b>Mobile</b></td>
+    <td>
+      <img alt="Flutter" src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white">
+      <img alt="Dart" src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white">
+      <img alt="Android" src="https://img.shields.io/badge/Android-34A853?style=flat-square&logo=android&logoColor=white">
+    </td>
+  </tr>
+  <tr>
+    <td><b>Backend</b></td>
+    <td>
+      <img alt="Node.js" src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white">
+      <img alt="MySQL" src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white">
+    </td>
+  </tr>
+  <tr>
+    <td><b>Server</b></td>
+    <td>
+      <img alt="Ubuntu" src="https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white">
+      <img alt="Nginx" src="https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white">
+    </td>
+  </tr>
+  <tr>
+    <td><b>Marketing</b></td>
+    <td>
+      <img alt="Google Ads" src="https://img.shields.io/badge/Google%20Ads-4285F4?style=flat-square&logo=googleads&logoColor=white">
+      <img alt="Meta Ads" src="https://img.shields.io/badge/Meta%20Ads-0467DF?style=flat-square&logo=meta&logoColor=white">
+    </td>
+  </tr>
+  <tr>
+    <td><b>Analytics</b></td>
+    <td>
+      <img alt="GA4" src="https://img.shields.io/badge/GA4-E37400?style=flat-square&logo=googleanalytics&logoColor=white">
+      <img alt="Tag Manager" src="https://img.shields.io/badge/Tag%20Manager-246FDB?style=flat-square&logo=googletagmanager&logoColor=white">
+    </td>
+  </tr>
+</table>
 
 ### Featured project
 
-- [Mediary](https://github.com/binshefat/medtracker): a medicine tracker app with reminders, prescriptions, reports and dose history, built with Flutter
+**[Mediary](https://github.com/binshefat/medtracker)**, an offline medicine tracker built with Flutter
+
+- Medicine schedules with daily reminders and low-stock warnings
+- Prescriptions and medical reports stored with photo or PDF attachments
+- English and Bangla support
+- Data stays on the device
+
+`Flutter` `Dart` `Hive` `Provider` `Local notifications`
 
 ### Education
 
-B.Tech in Computer Science & Engineering, I.K. Gujral Punjab Technical University (2021–2025)
-
-Open to remote jobs and freelance projects.
+**B.Tech in Computer Science & Engineering**, I.K. Gujral Punjab Technical University (2021–2025)
