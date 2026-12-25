@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>Full-Stack &amp; Mobile App Developer &nbsp;|&nbsp; Performance Marketing Specialist</b><br>
-  SaaS &nbsp;·&nbsp; Web &nbsp;·&nbsp; Android &amp; iOS &nbsp;·&nbsp; Telegram Bots &nbsp;·&nbsp; Google &amp; Meta Ads<br>
+  SaaS &nbsp;·&nbsp; Web &nbsp;·&nbsp; AI Apps &nbsp;·&nbsp; Android &amp; iOS &nbsp;·&nbsp; Telegram Bots &nbsp;·&nbsp; Google &amp; Meta Ads<br>
   Bangladesh (UTC+6) &nbsp;·&nbsp; Open to remote jobs and freelance projects
 </p>
 
@@ -17,13 +17,13 @@
 
 ### About me
 
-I build SaaS products, web apps, mobile apps and Telegram bots, and I know how to bring users to them. I have about 4 years of experience in development and digital marketing, across my own businesses and client work.
+I build SaaS products, web apps, mobile apps, AI-powered apps and Telegram bots, and I know how to bring users to them. I have about 4 years of experience in development and digital marketing, across my own businesses and client work.
 
 ### What I do
 
 | Web and SaaS | Mobile apps | Growth and tracking |
 | :--- | :--- | :--- |
-| SaaS products, web apps, Telegram bots, REST APIs and API integrations, deployed on Ubuntu VPS with Nginx | Flutter apps for Android, iOS and iPad, with local storage, notifications and multi-language support | Google Ads and Meta Ads campaigns, SEO, GA4, Tag Manager and conversion tracking |
+| SaaS products, web apps, AI-powered apps, Telegram bots, REST APIs and API integrations, deployed on Ubuntu VPS with Nginx | Flutter apps for Android, iOS and iPad, with local storage, notifications and multi-language support | Google Ads and Meta Ads campaigns, SEO, GA4, Tag Manager and conversion tracking |
 
 ### Tech stack
 

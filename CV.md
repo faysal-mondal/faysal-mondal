@@ -19,6 +19,7 @@ Developer with about 4 years of experience building SaaS products, web apps, Tel
 | **Mobile** | Flutter, Dart, Kotlin, Android, iOS, iPadOS |
 | **Frontend** | HTML, CSS, JavaScript, React, Tailwind CSS |
 | **Backend** | Node.js, Express, Python, MySQL, PostgreSQL, REST APIs, Firebase |
+| **AI** | AI-powered apps |
 | **Payments** | Stripe subscriptions, one-time payments, usage-based billing |
 | **Server** | Ubuntu, VPS, Nginx, Docker |
 | **Marketing** | Google Ads, Meta Ads, SEO |
