@@ -1,8 +1,8 @@
 <h1 align="center">Md Faysal Mondal</h1>
 
 <p align="center">
-  <b>Full-Stack &amp; Mobile App Developer &nbsp;|&nbsp; Performance Marketing Specialist</b><br>
-  SaaS &nbsp;·&nbsp; Web &nbsp;·&nbsp; AI Apps &nbsp;·&nbsp; Android &amp; iOS &nbsp;·&nbsp; Telegram Bots &nbsp;·&nbsp; Google &amp; Meta Ads<br>
+  <b>Flutter &amp; Full-Stack Developer &nbsp;|&nbsp; Android, iOS, React, Node.js</b><br>
+  SaaS &nbsp;·&nbsp; Web &nbsp;·&nbsp; AI Apps &nbsp;·&nbsp; Telegram Bots &nbsp;·&nbsp; Google &amp; Meta Ads<br>
   Bangladesh (UTC+6) &nbsp;·&nbsp; Open to remote jobs and freelance projects
 </p>
 

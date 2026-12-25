@@ -1,6 +1,6 @@
 # Md Faysal Mondal
 
-**Full-Stack & Mobile App Developer | Performance Marketing Specialist**
+**Flutter & Full-Stack Developer | Android, iOS, React, Node.js**
 
 Bangladesh (UTC+6) · Open to remote roles and freelance projects
 
