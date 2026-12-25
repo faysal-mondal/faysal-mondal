@@ -89,6 +89,13 @@ Developer building Flutter apps for clients since 2022, and now also SaaS produc
 - Prescriptions and medical reports stored with photo or PDF attachments
 - English and Bangla support, with all data kept on the device
 
+### [Pharmacy inventory analysis](https://github.com/faysal-mondal/pharmacy-inventory-analysis)
+
+*Data analysis on simulated sales and stock data · SQL, Python, pandas*
+
+- Cleans sales records and measures expiry loss and empty shelves in SQL
+- Tests a new ordering rule on six months it had never seen, and compares it with the old one
+
 ## Education
 
 - **B.Tech in Computer Science & Engineering**, I.K. Gujral Punjab Technical University (2021–2025)

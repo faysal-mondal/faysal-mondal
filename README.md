@@ -117,6 +117,13 @@ I build SaaS products, web apps, mobile apps, AI-powered apps and Telegram bots,
 
 `Flutter` `Dart` `Hive` `Provider` `Local notifications`
 
+**[Pharmacy inventory analysis](https://github.com/faysal-mondal/pharmacy-inventory-analysis)**, a data analysis project on simulated sales and stock data
+
+- Cleans sales records and measures expiry loss and empty shelves in SQL
+- Tests a new ordering rule on six months it had never seen, with missed sales down from Tk 429k to Tk 16k
+
+`SQL` `Python` `pandas` `matplotlib` `pytest`
+
 ### Education
 
 - **B.Tech in Computer Science & Engineering**, I.K. Gujral Punjab Technical University (2021–2025)
