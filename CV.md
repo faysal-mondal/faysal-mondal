@@ -10,7 +10,7 @@ Bangladesh (UTC+6) · Open to remote roles and freelance projects
 
 ## Summary
 
-Developer with about 4 years of experience building SaaS products, web apps, Telegram bots and Flutter apps for Android, iOS and iPad. Also runs Google Ads and Meta Ads and sets up analytics and conversion tracking, so products are built with their users and growth in mind.
+Developer building Flutter apps for clients since 2022, and now also SaaS products, web apps and Telegram bots. Also runs Google Ads and Meta Ads and sets up analytics and conversion tracking, so products are built with their users and growth in mind.
 
 ## Skills
 
