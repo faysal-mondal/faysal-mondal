@@ -23,7 +23,7 @@ I build SaaS products, web apps, mobile apps, AI-powered apps and Telegram bots,
 
 | Web and SaaS | Mobile apps | Growth and tracking |
 | :--- | :--- | :--- |
-| SaaS products, web apps, AI-powered apps, Telegram bots, REST APIs and API integrations, deployed on Ubuntu VPS with Nginx | Flutter apps for Android, iOS and iPad, with local storage, notifications and multi-language support | Google Ads and Meta Ads campaigns, SEO, GA4, Tag Manager and conversion tracking |
+| SaaS products, web apps, AI-powered apps, Telegram bots, REST APIs and API integrations, deployed on Ubuntu VPS with Nginx | Flutter apps for Android, iOS and iPad, with local storage, notifications and multi-language support | Google Ads and Meta Ads campaigns, SEO, GA4, Tag Manager, server-side conversion tracking, attribution and CRM integrations |
 
 ### Tech stack
 

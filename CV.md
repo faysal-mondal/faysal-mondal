@@ -23,7 +23,7 @@ Developer building Flutter apps for clients since 2022, and now also SaaS produc
 | **Payments** | Stripe subscriptions, one-time payments, usage-based billing |
 | **Server** | Ubuntu, VPS, Nginx, Docker |
 | **Marketing** | Google Ads, Meta Ads, SEO |
-| **Analytics** | GA4, Google Tag Manager, Meta Pixel, SQL, Excel |
+| **Analytics** | GA4, Google Tag Manager, Meta Pixel, server-side tracking, SQL, Excel |
 
 ## Experience
 
@@ -50,7 +50,8 @@ Developer building Flutter apps for clients since 2022, and now also SaaS produc
 *Own businesses and client work · Remote*
 
 - Run Google Ads and Meta Ads campaigns for my own businesses and for clients
-- Set up GA4, Google Tag Manager, Meta Pixel and conversion tracking
+- Set up conversion tracking and attribution with GA4, Google Tag Manager and Meta Pixel
+- Handle server-side tracking and CRM integrations, and fix mismatched ad and analytics data
 - Handle SEO, campaign management and client communication
 
 ## Projects
